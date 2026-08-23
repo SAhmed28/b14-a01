@@ -26,6 +26,16 @@ a {
     border-radius: 5px;
     border: none;
 }
+.outline-btn-primary{
+    display: inline-block;
+    padding: 0.75rem 2.5rem;
+    background-color: transparent;
+    color: #1D4ED8;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 5px;
+    border: 2px solid #1D4ED8;
+}
 
 
 /* ------------- Custom styling start ------------- */
@@ -74,13 +84,13 @@ nav ul li a {
     padding: 6rem 0 2rem;
 }
 .hero-content p{
-    padding: 0 0 15rem;
+    padding: 0 0 10rem;
 
 }
 
 
 /* Speakers */
-.speakers {
+.speakers, .pricing {
     max-width: 1200px;
     margin: 0 auto;
     padding: 80px 2rem;
@@ -94,34 +104,108 @@ nav ul li a {
     width: 100%;
 }
 
-.cards {
+.speakers .cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 40px;
 }
 
-.card small{
+.speakers .card small{
     color: #2563EB;
     font-size: 12px;
     line-height: 18px;
 }
-.card h4{
+.speakers .card h4{
     font-size: 20px;
     font-weight: bold;
     margin: 10px 0;
     color: #0D1B2A;
 }
-.card p{
+.speakers .card p{
     font-size: 14px;
     line-height: 20px;
     color: #575757;
 }
 
-.card {
+.speakers .card {
     width: 100%;
 }
 
-.card img {
+.speakers .card img {
     width: 100%;
     display: block;
+}
+
+
+
+/* pricing */
+.pricing {
+    padding: 80px 2rem;
+}
+
+.pricing h1 {
+    margin: 0 0 10px;
+    text-align: center;
+    font-size: 48px;
+}
+
+.pricing > small {
+    display: block;
+    text-align: center;
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 50px;
+}
+.pricing .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.pricing .card {
+    flex: 1;
+    max-width: 380px;
+
+    padding: 35px;
+    border-radius: 16px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.pricing .card:nth-child(2) {
+    background-color: #0d1b2a;
+    color: white;
+}
+
+.pricing .card p {
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #888;
+}
+
+.pricing .card h2 {
+    font-size: 44px;
+    margin: 10px 0 0;
+}
+
+.pricing .card small {
+    color: #888;
+}
+
+.pricing .card ul {
+    margin-top: 30px;
+    padding-top: 25px;
+}
+
+.pricing .card li {
+    margin-bottom: 15px;
+}
+.pricing .card button {
+    width: 100%;
+    padding: 15px;
+    margin-top: auto;
 }
