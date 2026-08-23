@@ -1,3 +1,77 @@
-body{
-    background-color: blueviolet;
+/* ------------- Default styling off ------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul, ol {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ------------- Common styling start ------------- */
+.primary-btn {
+    display: inline-block;
+    padding: 0.75rem 2.5rem;
+    background-color: #1D4ED8;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 5px;
+    border: none;
+}
+
+
+/* ------------- Custom styling start ------------- */
+nav{
+    margin: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+nav ul li a {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #575757;
+    font-family: arial, sans-serif;
+}
+
+
+
+
+/* Hero section */
+
+.hero{
+    background-image: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url("./assets/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 600px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+   
+}
+.hero-content{
+    color: #fff;
+    max-width: 500px;
+    width: 90%;
+}
+.hero-content h1{
+    font-size: 3rem;
+    font-weight: 700;
+    padding: 6rem 0 2rem;
+}
+.hero-content p{
+    padding: 0 0 15rem;
+
 }
