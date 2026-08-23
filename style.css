@@ -3,6 +3,8 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    max-width: 1200px;
+    font-family: Arial, Helvetica, sans-serif;
 }
 ul, ol {
     list-style: none;
@@ -74,4 +76,52 @@ nav ul li a {
 .hero-content p{
     padding: 0 0 15rem;
 
+}
+
+
+/* Speakers */
+.speakers {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 2rem;
+}
+
+.speakers h1 {
+    margin: 0;
+    margin-bottom: 40px;
+    text-align: center;
+    font-size: 56px;
+    width: 100%;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.card small{
+    color: #2563EB;
+    font-size: 12px;
+    line-height: 18px;
+}
+.card h4{
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+    color: #0D1B2A;
+}
+.card p{
+    font-size: 14px;
+    line-height: 20px;
+    color: #575757;
+}
+
+.card {
+    width: 100%;
+}
+
+.card img {
+    width: 100%;
+    display: block;
 }
